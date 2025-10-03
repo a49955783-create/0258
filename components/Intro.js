@@ -1,0 +1,2 @@
+import {useState,useEffect} from 'react';
+export default function Intro(){const[show,setShow]=useState(true);useEffect(()=>{const t=setTimeout(()=>setShow(false),2500);return()=>clearTimeout(t)},[]);if(!show)return null;return(<div className="fixed inset-0 bg-slab flex flex-col items-center justify-center z-50"><img src="/3.png" className="w-28 h-28 mb-4"/><h1 className="text-2xl font-bold">تحديث مركز العمليات للشرطة</h1></div>);}
